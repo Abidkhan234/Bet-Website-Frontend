@@ -1,0 +1,56 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+* {
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+.bg-hero {
+  background-image: url("../public/HomPage/hero-section/banner-bg-CRC23QtO.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+}
+
+.bg-hero-2 {
+  background-image: url("../public/HomPage/Live-Section/live-match-bg-_4memKfg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+}
+
+.bg-hero-3 {
+  background-image: url("../public/HomPage/Gaming-Section/gaming-bg-DAonbsf0.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+}
+
+.bg-hero-4 {
+  background-image: url("../public/HomPage/Gaming-Section/sport-bg-CSGtJ1lK.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+}
+
+.card-bg-img {
+  background-image: url("../public/HomPage/Gaming-Section/gaming-img-2.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+}
+
+.card-bg-img-2 {
+  background-image: url("../public/HomPage/Gaming-Section/gaming-card-bg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center ceter;
+}
+
+.card-bg-img-3 {
+  background-image: url("../public/HomPage/Gaming-Section/sport.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center ceter;
+}
