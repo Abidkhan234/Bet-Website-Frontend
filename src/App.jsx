@@ -6,6 +6,7 @@ import SportsPage from "./pages/SportsPage";
 import GamingPage from "./pages/GamingPage";
 import GamesPage from "./pages/GamesPage";
 import PageLayout from "./Layout/PageLayout";
+import CreateBetPage from "./pages/CreateBetPage";
 
 const App = () => {
   return (
@@ -14,6 +15,7 @@ const App = () => {
         <Route element={<PageLayout />}>
           <Route index element={<HomePage />} />
           <Route path="/live-matches" element={<LiveMatchesPage />} />
+          <Route path="/create-bet" element={<CreateBetPage />} />
           <Route path="/gaming" element={<GamingPage />} />
           <Route path="/sports" element={<SportsPage />} />
           <Route path="/games" element={<GamesPage />} />

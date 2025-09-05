@@ -1,6 +1,6 @@
 import { gamesCardData } from "../../Constant/data";
 import avatarimage from "../../../public/HomPage/Gaming-Section/avatar-img.png";
-const GamesSection = () => {
+const GamesSection = ({cardData}) => {
   return (
     <section className="w-full h-full lg:px-24 px-10 py-8 bg-[#15191f] flex flex-col gap-5 text-white">
       <div className="flex flex-col gap-3 items-center text-center">
@@ -15,7 +15,7 @@ const GamesSection = () => {
         </p>
       </div>
       <div className="grid grid-cols-12 gap-5 w-full h-full">
-        {gamesCardData.map((v, i) => (
+        {cardData.map((v, i) => (
           <div
             className={`lg:col-span-3 md:col-span-4 sm:col-span-6 col-span-12 h-[250px] w-full bg-no-repeat bg-center bg-cover rounded-xl px-1 py-2`}
             style={{ backgroundImage: `url(${v.image})` }}

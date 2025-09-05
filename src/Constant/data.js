@@ -22,6 +22,19 @@ import googleIcon from '../../public/Modal-images/google-icon.png'
 import appleIcon from '../../public/Modal-images/apple-icon.png'
 import facebookIcon from '../../public/Modal-images/fb-icon.png'
 
+import bgCardUrl1 from '../../public/GamingPage/GamingSection/gaming-img-2.png'
+import bgCardUrl2 from '../../public/GamingPage/GamingSection/gaming-card-bg.png'
+import avatar from '../../public/GamingPage/GamingSection/avatar-img.png'
+
+import icon1 from "../../public/Modal-images/mybets-icon.png";
+import icon2 from "../../public/Modal-images/Invitations-icon.png";
+import icon3 from "../../public/Modal-images/disputes-icon.png";
+import icon4 from "../../public/Modal-images/bank-icon.png";
+import icon5 from "../../public/Modal-images/change-pass.png";
+import icon6 from "../../public/Modal-images/help-icon.png";
+import icon7 from "../../public/Modal-images/setting-icon.png";
+import icon8 from "../../public/Modal-images/logout-icon.png";
+
 const items = [
     {
         text: "All",
@@ -125,6 +138,142 @@ const sportsSlideData = [
     },
 ];
 
+const sportsSlideData2 = [
+    {
+        title: "UEFA Champions League",
+        liveTime: "Live 39'",
+        team1: "Bar",
+        team1Score: 2,
+        team1Image: barcaImage,
+        team2: "Mci",
+        team2Image: mcityImage,
+        team2Score: 3,
+        stadiumName: "Camp Nou Stadium",
+    },
+    {
+        title: "UEFA Champions League",
+        liveTime: "Live 39'",
+        team1: "Bar",
+        team1Score: 2,
+        team1Image: barcaImage,
+        team2: "Mci",
+        team2Image: mcityImage,
+        team2Score: 3,
+        stadiumName: "Camp Nou Stadium",
+    },
+    {
+        title: "UEFA Champions League",
+        liveTime: "Live 39'",
+        team1: "Bar",
+        team1Score: 2,
+        team1Image: barcaImage,
+        team2: "Mci",
+        team2Image: mcityImage,
+        team2Score: 3,
+        stadiumName: "Camp Nou Stadium",
+    },
+    {
+        title: "UEFA Champions League",
+        liveTime: "Live 39'",
+        team1: "Bar",
+        team1Score: 2,
+        team1Image: barcaImage,
+        team2: "Mci",
+        team2Image: mcityImage,
+        team2Score: 3,
+        stadiumName: "Camp Nou Stadium",
+    },
+    {
+        title: "UEFA Champions League",
+        liveTime: "Live 39'",
+        team1: "Bar",
+        team1Score: 2,
+        team1Image: barcaImage,
+        team2: "Mci",
+        team2Image: mcityImage,
+        team2Score: 3,
+        stadiumName: "Camp Nou Stadium",
+    },
+    {
+        title: "UEFA Champions League",
+        liveTime: "Live 39'",
+        team1: "Bar",
+        team1Score: 2,
+        team1Image: barcaImage,
+        team2: "Mci",
+        team2Image: mcityImage,
+        team2Score: 3,
+        stadiumName: "Camp Nou Stadium",
+    },
+    {
+        title: "UEFA Champions League",
+        liveTime: "Live 39'",
+        team1: "Bar",
+        team1Score: 2,
+        team1Image: barcaImage,
+        team2: "Mci",
+        team2Image: mcityImage,
+        team2Score: 3,
+        stadiumName: "Camp Nou Stadium",
+    },
+    {
+        title: "UEFA Champions League",
+        liveTime: "Live 39'",
+        team1: "Bar",
+        team1Score: 2,
+        team1Image: barcaImage,
+        team2: "Mci",
+        team2Image: mcityImage,
+        team2Score: 3,
+        stadiumName: "Camp Nou Stadium",
+    },
+    {
+        title: "UEFA Champions League",
+        liveTime: "Live 39'",
+        team1: "Bar",
+        team1Score: 2,
+        team1Image: barcaImage,
+        team2: "Mci",
+        team2Image: mcityImage,
+        team2Score: 3,
+        stadiumName: "Camp Nou Stadium",
+    },
+    {
+        title: "UEFA Champions League",
+        liveTime: "Live 39'",
+        team1: "Bar",
+        team1Score: 2,
+        team1Image: barcaImage,
+        team2: "Mci",
+        team2Image: mcityImage,
+        team2Score: 3,
+        stadiumName: "Camp Nou Stadium",
+    },
+    {
+        title: "UEFA Champions League",
+        liveTime: "Live 39'",
+        team1: "Bar",
+        team1Score: 2,
+        team1Image: barcaImage,
+        team2: "Mci",
+        team2Image: mcityImage,
+        team2Score: 3,
+        stadiumName: "Camp Nou Stadium",
+    },
+    {
+        title: "UEFA Champions League",
+        liveTime: "Live 39'",
+        team1: "Bar",
+        team1Score: 2,
+        team1Image: barcaImage,
+        team2: "Mci",
+        team2Image: mcityImage,
+        team2Score: 3,
+        stadiumName: "Camp Nou Stadium",
+    },
+
+];
+
 const gamingSlideData = [
     {
         text: "FIFA Champions League",
@@ -216,4 +365,155 @@ const authLinks = [
     }
 ]
 
-export { sportsSlideData, items, gamingSlideData, gamesCardData, links, authLinks }
+const listItmes = [
+    {
+        text: "Football",
+    },
+    {
+        text: "Basketball",
+    },
+    {
+        text: "Cricket",
+    },
+    {
+        text: "Baseball",
+    },
+];
+
+const gamingCardData = [
+    {
+        title: "Tekken 8 Championship",
+        bgCardUrl: bgCardUrl1
+    },
+    {
+        title: "FIFA Champions League",
+        bgCardUrl: bgCardUrl2
+    },
+    {
+        title: "DOTA 2 Championship",
+        bgCardUrl: bgCardUrl1
+    },
+    {
+        title: "Counter Strike 2",
+        bgCardUrl: bgCardUrl2
+    },
+    {
+        title: "Tekken 8 Championship",
+        bgCardUrl: bgCardUrl1
+    },
+    {
+        title: "FIFA Champions League",
+        bgCardUrl: bgCardUrl2
+    },
+    {
+        title: "DOTA 2 Championship",
+        bgCardUrl: bgCardUrl1
+    },
+    {
+        title: "Counter Strike 2",
+        bgCardUrl: bgCardUrl2
+    },
+    {
+        title: "Counter Strike 2",
+        bgCardUrl: bgCardUrl1
+    },
+]
+
+const sportsCardData = [
+    {
+        title: "Football Championship",
+        bgCardUrl: bgCardUrl1
+    },
+    {
+        title: "Basketball Championship",
+        bgCardUrl: bgCardUrl2
+    },
+    {
+        title: "Tennis Championship",
+        bgCardUrl: bgCardUrl1
+    },
+    {
+        title: "FIFA Champions League",
+        bgCardUrl: bgCardUrl2
+    },
+    {
+        title: "FIFA Champions League",
+        bgCardUrl: bgCardUrl1
+    },
+    {
+        title: "FIFA Champions League",
+        bgCardUrl: bgCardUrl2
+    },
+    {
+        title: "FIFA Champions League",
+        bgCardUrl: bgCardUrl1
+    },
+    {
+        title: "FIFA Champions League",
+        bgCardUrl: bgCardUrl2
+    },
+    {
+        title: "FIFA Champions League",
+        bgCardUrl: bgCardUrl1
+    },
+]
+
+const profileItems = [{
+    icon: icon1,
+    text: "My Bets",
+    path: ""
+},
+{
+    icon: icon2,
+    text: "Invitations",
+    path: ""
+},
+{
+    icon: icon3,
+    text: "Disputes",
+    path: ""
+},
+{
+    icon: icon4,
+    text: "My Earnings & Wallet",
+    path: ""
+},
+{
+    icon: icon5,
+    text: "Premium Features",
+    path: ""
+},
+{
+    icon: icon6,
+    text: "Payment Information",
+    path: ""
+},
+{
+    icon: icon7,
+    text: "Settings",
+    path: ""
+},
+{
+    icon: icon8,
+    text: "Logout",
+    path: ""
+},
+]
+
+const invitedUser = [
+    {
+        name: "Ruth Lee",
+        avatar: avatar
+    },
+    {
+        name: "Denise Cunningham",
+        avatar: avatar
+    },
+    {
+        name: "Denise Cunningham",
+        avatar: avatar
+    }
+
+]
+
+export { sportsSlideData, items, gamingSlideData, gamesCardData, links, authLinks, sportsSlideData2, listItmes, gamingCardData, sportsCardData, profileItems, invitedUser }

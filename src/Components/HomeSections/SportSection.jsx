@@ -1,5 +1,5 @@
 import avatarimage from "../../../public/HomPage/Gaming-Section/avatar-img.png";
-import Slider2 from "../UI/Slider2";
+import Slider2 from "../UI/Slider2.jsx";
 import { gamingSlideData } from "../../Constant/data.js";
 
 const SportSection = () => {

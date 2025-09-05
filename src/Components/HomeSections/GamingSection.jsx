@@ -1,4 +1,3 @@
-import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
 import avatarimage from "../../../public/HomPage/Gaming-Section/avatar-img.png";
 import Slider2 from "../UI/Slider2";
 import { gamingSlideData } from "../../Constant/data.js";

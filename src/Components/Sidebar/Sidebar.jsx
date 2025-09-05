@@ -6,7 +6,7 @@ import { NavLink } from "react-router";
 const Sidebar = ({ navLinks }) => {
   const { setToggleSidebar, setIsModalOpen, setSelectedModal, isModalOpen } =
     useUIContext();
-
+  const userName = JSON.parse(localStorage.getItem("userData"));
   return (
     <div className="flex flex-col gap-8">
       <div className="border-b border-[#52596a]">
@@ -39,28 +39,32 @@ const Sidebar = ({ navLinks }) => {
           </NavLink>
         ))}
       </div>
-      <div className="md:hidden flex items-center gap-2">
-        <button
-          className="font-medium text-lg text-white rounded-xl py-1.5 px-5 bg-linear-to-r from-[#a2f442] to-[#6cb11d] cursor-pointer basis-[50%]"
-          onClick={() => {
-            setIsModalOpen(!isModalOpen);
-            setSelectedModal("login");
-            setToggleSidebar(false);
-          }}
-        >
-          Login
-        </button>
-        <button
-          className="font-medium text-lg text-[#71d100] rounded-xl py-1.5 px-5 cursor-pointer border border-[#6cb11d] basis-[50%]"
-          onClick={() => {
-            setIsModalOpen(!isModalOpen);
-            setSelectedModal("register");
-            setToggleSidebar(false);
-          }}
-        >
-          Register
-        </button>
-      </div>
+      {userName?.email ? (
+        <></>
+      ) : (
+        <div className=" flex items-center gap-2">
+          <button
+            className="font-medium text-lg text-white rounded-xl py-1.5 px-5 bg-linear-to-r from-[#a2f442] to-[#6cb11d] cursor-pointer basis-[50%]"
+            onClick={() => {
+              setIsModalOpen(!isModalOpen);
+              setSelectedModal("login");
+              setToggleSidebar(false);
+            }}
+          >
+            Login
+          </button>
+          <button
+            className="font-medium text-lg text-[#71d100] rounded-xl py-1.5 px-5 cursor-pointer border border-[#6cb11d] basis-[50%]"
+            onClick={() => {
+              setIsModalOpen(!isModalOpen);
+              setSelectedModal("register");
+              setToggleSidebar(false);
+            }}
+          >
+            Register
+          </button>
+        </div>
+      )}
     </div>
   );
 };

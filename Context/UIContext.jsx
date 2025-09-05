@@ -8,6 +8,8 @@ export const UIProvider = ({ children }) => {
   const [selectedItem, setSelectedItem] = useState(0);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [selectedModal, setSelectedModal] = useState("login");
+  const [isNotifyModalOpen, setIsNotifyModalOpen] = useState(false);
+  const [profileModalOpen, setProfileModalOpen] = useState(false);
 
   return (
     <UIContext.Provider
@@ -22,6 +24,10 @@ export const UIProvider = ({ children }) => {
         setIsModalOpen,
         selectedModal,
         setSelectedModal,
+        isNotifyModalOpen,
+        setIsNotifyModalOpen,
+        profileModalOpen,
+        setProfileModalOpen,
       }}
     >
       {children}

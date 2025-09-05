@@ -1,18 +1,20 @@
-import FooterUpperSection from "../Components/Home/FooterUpperSection";
-import GamesSection from "../Components/Home/GamesSection";
-import GamingSection from "../Components/Home/GamingSection";
-import HeroSection from "../Components/Home/HeroSection";
-import LiveMatchesSection from "../Components/Home/LiveMatchesSection";
-import SportSection from "../Components/Home/SportSection";
+import FooterUpperSection from "../Components/HomeSections/FooterUpperSection";
+import GamesSection from "../Components/RepeatedSection/GamesSection";
+import GamingSection from "../Components/HomeSections/GamingSection";
+import HeroSection from "../Components/HomeSections/HeroSection";
+import LiveMatchesSection from "../Components/RepeatedSection/LiveMatchesSection";
+import SportSection from "../Components/HomeSections/SportSection";
+import bannerImage from "../../public/HomPage/hero-section/banner-bg-CRC23QtO.png";
+import { gamesCardData, sportsSlideData } from "../Constant/data";
 
 const HomePage = () => {
   return (
     <div>
       <div>
-        <HeroSection />
+        <HeroSection bgImageUrl={bannerImage} />
       </div>
       <div>
-        <LiveMatchesSection />
+        <LiveMatchesSection isHomePage={true} cardData={sportsSlideData} />
       </div>
       <div>
         <GamingSection />
@@ -21,7 +23,7 @@ const HomePage = () => {
         <SportSection />
       </div>
       <div>
-        <GamesSection />
+        <GamesSection cardData={gamesCardData} />
       </div>
       <div>
         <FooterUpperSection />

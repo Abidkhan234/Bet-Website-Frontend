@@ -1,29 +1,15 @@
 import { HiOutlineMagnifyingGlass } from "react-icons/hi2";
 import icon from "../../../public/HomPage/hero-section/mouse-img.png";
 import MenuButton from "../UI/MenuButton";
+import { listItmes } from "../../Constant/data";
 
-const listItmes = [
-  {
-    text: "All Categories",
-  },
-  {
-    text: "Football",
-  },
-  {
-    text: "Basketball",
-  },
-  {
-    text: "Cricket",
-  },
-  {
-    text: "Baseball",
-  },
-];
-
-const HeroSection = () => {
+const HeroSection = ({ bgImageUrl }) => {
   return (
     <section className="relative text-white">
-      <div className={`min-h-[95vh] w-full bg-hero relative`}>
+      <div
+        className={`min-h-[95vh] w-full relative bg-no-repeat bg-cover bg-center`}
+        style={{ backgroundImage: `url(${bgImageUrl})`}}
+      >
         <div className="w-full max-w-[700px] opacity-80 absolute bottom-[15%] translate-y-[-15%] left-[50%] translate-x-[-50%] p-2 bg-[#15191f] border-2 border-[#434c58] rounded-2xl flex justify-between gap-2 items-center">
           <div className="min-[425px]:basis-[150px] basis-[120px] shrink-0">
             <MenuButton items={listItmes} />
