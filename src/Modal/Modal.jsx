@@ -40,6 +40,7 @@ const Modal = () => {
         >
           <div className="flex justify-end items-center">
             <button
+            type="button"
               className="cursor-pointer text-2xl text-white"
               onClick={() => setIsModalOpen(false)}
             >

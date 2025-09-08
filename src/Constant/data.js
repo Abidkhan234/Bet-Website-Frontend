@@ -35,6 +35,8 @@ import icon6 from "../../public/Modal-images/help-icon.png";
 import icon7 from "../../public/Modal-images/setting-icon.png";
 import icon8 from "../../public/Modal-images/logout-icon.png";
 
+import image from '../../public/Modal-images/alison-towers.png'
+
 const items = [
     {
         text: "All",
@@ -461,42 +463,37 @@ const sportsCardData = [
 const profileItems = [{
     icon: icon1,
     text: "My Bets",
-    path: ""
+    path: "/my-bets"
 },
 {
     icon: icon2,
     text: "Invitations",
-    path: ""
+    path: "/my-invitations"
 },
 {
     icon: icon3,
     text: "Disputes",
-    path: ""
+    path: "/my-disputes"
 },
 {
     icon: icon4,
     text: "My Earnings & Wallet",
-    path: ""
+    path: "/my-earning-wallet"
 },
 {
     icon: icon5,
     text: "Premium Features",
-    path: ""
+    path: "/"
 },
 {
     icon: icon6,
     text: "Payment Information",
-    path: ""
+    path: "/payment-information"
 },
 {
     icon: icon7,
     text: "Settings",
-    path: ""
-},
-{
-    icon: icon8,
-    text: "Logout",
-    path: ""
+    path: "/setting"
 },
 ]
 
@@ -516,4 +513,49 @@ const invitedUser = [
 
 ]
 
-export { sportsSlideData, items, gamingSlideData, gamesCardData, links, authLinks, sportsSlideData2, listItmes, gamingCardData, sportsCardData, profileItems, invitedUser }
+const settingLinks = [
+    {
+        text: "Change Password",
+        path: ""
+    },
+    {
+        text: "Notification",
+        path: "/notification"
+    },
+    {
+        text: "Contact Us",
+        path: ""
+    },
+    {
+        text: "Privacy Policy",
+        path: ""
+    },
+    {
+        text: "Terms & Conditions",
+        path: ""
+    },
+    {
+        text: "FAQs",
+        path: ""
+    },
+]
+
+const notification = [
+    {
+        img: image,
+        title: "Alison-towers",
+        description: "Lorem ipsum dolor sit amet consectetur, adipisicing elit.",
+    },
+    {
+        img: image,
+        title: "Alison-towers",
+        description: "Lorem ipsum dolor sit amet consectetur, adipisicing elit.",
+    },
+    {
+        img: image,
+        title: "Alison-towers",
+        description: "Lorem ipsum dolor sit amet consectetur, adipisicing elit.",
+    },
+];
+
+export { sportsSlideData, items, gamingSlideData, gamesCardData, links, authLinks, sportsSlideData2, listItmes, gamingCardData, sportsCardData, profileItems, invitedUser, settingLinks, notification }

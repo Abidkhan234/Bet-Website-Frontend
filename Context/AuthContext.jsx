@@ -11,13 +11,14 @@ export const AuthProvider = ({ children }) => {
     password: "",
   });
 
-  const { setIsModalOpen } = useUIContext();
+  const { setIsModalOpen, user, setUser } = useUIContext();
 
   const handleLogin = (e) => {
     e.preventDefault();
     localStorage.setItem("userData", JSON.stringify(userData));
     toast.success("Login Successfully");
     setIsModalOpen(false);
+    setUser(userData);
     setUserData({ userName: "", email: "", password: "" });
   };
 
@@ -27,6 +28,8 @@ export const AuthProvider = ({ children }) => {
         userData,
         setUserData,
         handleLogin,
+        user,
+        setUser,
       }}
     >
       {children}

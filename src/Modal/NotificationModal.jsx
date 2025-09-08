@@ -1,24 +1,6 @@
 import { NavLink } from "react-router";
 import useUIContext from "../../Context/UIContext";
-import image from "../../public/Modal-images/alison-towers.png";
-
-const notification = [
-  {
-    img: image,
-    title: "Alison-towers",
-    description: "Lorem ipsum dolor sit amet consectetur, adipisicing elit.",
-  },
-  {
-    img: image,
-    title: "Alison-towers",
-    description: "Lorem ipsum dolor sit amet consectetur, adipisicing elit.",
-  },
-  {
-    img: image,
-    title: "Alison-towers",
-    description: "Lorem ipsum dolor sit amet consectetur, adipisicing elit.",
-  },
-];
+import { notification } from "../Constant/data";
 
 const NotificationModal = () => {
   const { setIsNotifyModalOpen } = useUIContext();
@@ -29,14 +11,19 @@ const NotificationModal = () => {
         <h3 className="font-semibold text-2xl">Notifications</h3>
         <button
           className="font-medium text-sm text-[#7c8498] cursor-pointer"
-          onClick={() => setIsNotifyModalOpen(false)}
+          onClick={() => {
+            setIsNotifyModalOpen(false);
+          }}
         >
           Mark all read
         </button>
       </div>
       <div className="flex flex-col gap-4">
         {notification.map((v, i) => (
-          <div className="grid grid-cols-12 gap-2 w-full border-b-2 border-[#52596a] pb-1" key={i}>
+          <div
+            className="grid grid-cols-12 gap-2 w-full border-b-2 border-[#52596a] pb-1"
+            key={i}
+          >
             <div className="col-span-3 flex justify-center items-center">
               <img src={v.img} alt="" className="size-9 object-cover" />
             </div>
@@ -50,7 +37,13 @@ const NotificationModal = () => {
         ))}
       </div>
       <div className="flex justify-center items-center">
-        <NavLink to={""} className={`text-[#7c8498] text-sm`}>
+        <NavLink
+          to={"/notification"}
+          className={`text-[#7c8498] text-sm`}
+          onClick={() => {
+            setIsNotifyModalOpen(false);
+          }}
+        >
           View All Messages
         </NavLink>
       </div>

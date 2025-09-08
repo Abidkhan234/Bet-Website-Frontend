@@ -10,6 +10,14 @@ export const UIProvider = ({ children }) => {
   const [selectedModal, setSelectedModal] = useState("login");
   const [isNotifyModalOpen, setIsNotifyModalOpen] = useState(false);
   const [profileModalOpen, setProfileModalOpen] = useState(false);
+  const [activeState, setActiveState] = useState({
+    text: "Pending",
+    textColor: "text-[#fdbf21]",
+  });
+  const [activeState2, setActiveState2] = useState(0);
+  const [user, setUser] = useState(
+    JSON.parse(localStorage.getItem("userData")) || null
+  );
 
   return (
     <UIContext.Provider
@@ -28,6 +36,12 @@ export const UIProvider = ({ children }) => {
         setIsNotifyModalOpen,
         profileModalOpen,
         setProfileModalOpen,
+        activeState,
+        setActiveState,
+        activeState2,
+        setActiveState2,
+        user,
+        setUser,
       }}
     >
       {children}

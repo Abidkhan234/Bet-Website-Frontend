@@ -7,6 +7,16 @@ import GamingPage from "./pages/GamingPage";
 import GamesPage from "./pages/GamesPage";
 import PageLayout from "./Layout/PageLayout";
 import CreateBetPage from "./pages/CreateBetPage";
+import ProfileDetailPage from "./pages/ProfileDetailPage";
+import PageLayout3 from "./Layout/PageLayout3";
+import MyBetsPage from "./pages/MyBetsPage";
+import InvitationPage from "./pages/InvitationPage";
+import DisputePage from "./pages/DisputePage";
+import EarningWalletPage from "./pages/EarningWalletPage";
+import PaymentInformationPage from "./pages/PaymentInformationPage";
+import SettingPage from "./pages/SettingPage";
+import NotificationPage from "./pages/NotificationPage";
+import ChattingPage from "./pages/ChattingPage";
 
 const App = () => {
   return (
@@ -19,6 +29,20 @@ const App = () => {
           <Route path="/gaming" element={<GamingPage />} />
           <Route path="/sports" element={<SportsPage />} />
           <Route path="/games" element={<GamesPage />} />
+          <Route path="/chatting" element={<ChattingPage />} />
+          <Route element={<PageLayout3 />}>
+            <Route path="/profile-details" element={<ProfileDetailPage />} />
+            <Route path="/my-bets" element={<MyBetsPage />} />
+            <Route path="/my-invitations" element={<InvitationPage />} />
+            <Route path="/my-disputes" element={<DisputePage />} />
+            <Route path="/my-earning-wallet" element={<EarningWalletPage />} />
+            <Route path="/setting" element={<SettingPage />} />
+            <Route path="/notification" element={<NotificationPage />} />
+            <Route
+              path="/payment-information"
+              element={<PaymentInformationPage />}
+            />
+          </Route>
         </Route>
       </Routes>
     </div>

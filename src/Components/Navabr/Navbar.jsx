@@ -5,26 +5,26 @@ import useUIContext from "../../../Context/UIContext";
 import { AnimatePresence, motion } from "motion/react";
 import Sidebar from "../Sidebar/Sidebar";
 import { links } from "../../Constant/data";
-import Modal from "../../Modal/Modal";
+import ProfileModal from "../../Modal/ProfileModal";
 import { GoPlus } from "react-icons/go";
 import { BiMessageDetail } from "react-icons/bi";
 import { HiOutlineMagnifyingGlass } from "react-icons/hi2";
 import Avatar from "../../../public/HomPage/Gaming-section/avatar-img.png";
 import NotificationModal from "../../Modal/NotificationModal";
-import ProfileModal from "../../Modal/ProfileModal";
 import { useEffect, useState } from "react";
 
 const Navbar = () => {
   const {
     toggleSidebar,
     setToggleSidebar,
-    isModalOpen,
-    setIsModalOpen,
     setSelectedModal,
     isNotifyModalOpen,
-    setIsNotifyModalOpen,
+    isModalOpen,
+    setIsModalOpen,
     profileModalOpen,
     setProfileModalOpen,
+    setIsNotifyModalOpen,
+    user,
   } = useUIContext();
 
   const [prevScrollPos, setPrevScrollPos] = useState(0);
@@ -44,8 +44,6 @@ const Navbar = () => {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, [prevScrollPos]);
-
-  const userName = JSON.parse(localStorage.getItem("userData"));
 
   return (
     <motion.nav
@@ -70,7 +68,7 @@ const Navbar = () => {
       transition={{
         duration: 0.35,
       }}
-      className={`fixed top-0 left-0 right-0 mt-10 z-50`}
+      className={`fixed top-0 left-0 right-0 mt-10 z-40`}
     >
       <div className="w-full flex justify-center items-center">
         <div className="flex justify-between items-center py-2 min-[375px]:px-4 px-2.5 border-2 border-[#52596a] rounded-3xl w-full sm:max-w-[94%] max-w-[95%]">
@@ -98,10 +96,10 @@ const Navbar = () => {
             ))}
           </div>
           <div className="flex items-center gap-4">
-            {userName?.email ? (
+            {user?.email ? (
               <div className="flex min-[430px]:gap-3 gap-1.5 items-center">
                 <div className="text-lg bg-[#fff] text-[#15191f] p-2 md:rounded-xl rounded-full">
-                  <NavLink to={""} className={``}>
+                  <NavLink to={"/chatting"} className={``}>
                     <BiMessageDetail />
                   </NavLink>
                 </div>
@@ -186,19 +184,6 @@ const Navbar = () => {
             className="fixed top-0 left-0 w-full h-full max-w-[400px] bg-black z-30 py-6"
           >
             <Sidebar navLinks={links} />
-          </motion.div>
-        )}
-      </AnimatePresence>
-      <AnimatePresence>
-        {isModalOpen && (
-          <motion.div
-            initial={{ y: 30, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            exit={{ y: 30, opacity: 0 }}
-            transition={{ duration: 0.4 }}
-            className="fixed left-[50%] top-[50%] translate-x-[-50%] translate-y-[-50%] w-full md:max-w-[1000px] md:h-full h-[650px] z-20 bg-[#15191f] rounded-xl overflow-auto"
-          >
-            <Modal />
           </motion.div>
         )}
       </AnimatePresence>

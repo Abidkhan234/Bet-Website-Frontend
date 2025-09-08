@@ -54,3 +54,8 @@
   background-size: cover;
   background-position: center ceter;
 }
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  display: none;
+}
